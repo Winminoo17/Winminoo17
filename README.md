@@ -14,6 +14,6 @@ I'm a student developer who enjoys learning by building projects and exploring n
 - Data analysis and prediction projects
 
 ## Interests
-Web development · AI and machine learning · Data analysis · Building practical projects
+AI and machine learning · Data analysis · Building practical projects
 
 I'm always learning and improving, and I'm open to collaboration and new ideas.
